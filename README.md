@@ -1,31 +1,45 @@
-![Lyshen · Agent & Full-Stack Development](assets/lyshen.svg)
+![Lyshen · AI Agent × Full-Stack](assets/lyshen.svg)
 
-# 你好，我是 Lyshen 👋
+# 嗨，我是 Lyshen 👋
 
-我做 **Agent 全栈开发**，喜欢把技术做成真正用得上的东西。项目有大有小，有时是一个每天都会用到的小工具，有时是一套从模型到界面都要自己打磨的系统。
+我做 **AI Agent 全栈开发**。喜欢把技术做成自己也愿意每天用的东西，小到一个省几次按键的工具，大到一套能让人和 Agent 协作的系统。
 
-做 Agent 时，我尤其在意一个问题：**任务跑到一半失败了，用户能知道出了什么事、接着往下做吗？** 这件事从工具调用、后端状态管理，一直牵涉到前端怎么显示进度、怎么让人接手。这样的细节，正是我喜欢做全栈的原因。
+## 我怎样做 Agent
 
-## 公开作品
+我常拿一个问题检验设计：**如果 Agent 在第 8 步停了，用户还要从第 1 步重来吗？**
 
-### [轻羽输入法 · Plume IME](https://github.com/lss1314dks/Plume-IME)
+- **从界面看**，用户得知道哪几步已经完成，哪一步需要自己决定。
+- **往后端走**，要能找回上一次执行的状态，重试时别把已经做过的事再做一遍。
+- **回到模型和工具**，能用代码确定的结果就交给代码，让模型处理需要理解和判断的部分。
 
-一款可以完全离线使用的 Windows 中文输入法。写代码时常常要在中文、英文和符号之间切换，我想把这些每天重复几百次的操作做得更顺手。
+我喜欢沿着这样一个小问题，从交互一路追到实现。技术栈也跟着问题走。
 
-从按键响应到候选框刷新，再到长句选词，我会用真实语料和延迟数据检查每次改动的效果。
+## 写给日常的工具
 
-`Rust`　`GPUI`　`Windows TSF`　`librime`　 ·　[下载轻羽](https://github.com/lss1314dks/Plume-IME/releases/latest)　[反馈问题](https://github.com/lss1314dks/Plume-IME/issues)
+<img align="left" width="56" src="assets/plume.svg" alt="像素羽毛">
 
-### [Beadify · 拼豆图纸生成器](https://github.com/lss1314dks/beadify-demo)
+**[Plume IME · 轻羽输入法](https://github.com/lss1314dks/Plume-IME)**<br>
+Windows 上的离线中文输入法
 
-把照片变成可以照着拼的像素图纸。这个小项目里，我感兴趣的是怎么用有限的格子和颜色，保留一张照片最有辨识度的部分。
+写代码时，刚打完一串变量名，下一秒就要写中文注释。我关心的是切换够不够顺、候选框跟不跟手，以及长句打到一半会不会突然卡一下。
 
-`TypeScript`　`图像处理`
-
-## 技术选择
-
-我会根据问题选工具。做 Web 应用时用过 **Vue 3、TypeScript 和 Spring Boot**，需要深入 Windows 输入链路时就用 **Rust**。做 Agent 也一样，先想清楚哪些步骤需要模型判断，哪些交给普通代码会更可靠。
+`Rust` `GPUI` `Windows TSF` `librime`　 [下载轻羽 ↗](https://github.com/lss1314dks/Plume-IME/releases/latest)
 
 ---
 
-如果你也在做 Agent，欢迎聊聊你遇到过最难复现的一次工具调用失败。给公开项目提建议，可以直接在对应仓库开 Issue。
+<img align="left" width="56" src="assets/beadify.svg" alt="拼豆小猫">
+
+**[Beadify · 拼豆图纸生成器](https://github.com/lss1314dks/beadify-demo)**<br>
+把一张照片变成能照着拼的图纸
+
+一张照片缩到几十格，哪些细节值得留下？我喜欢这个小项目，因为算法做出的每个取舍，最后都会变成一颗具体颜色的豆子。
+
+`TypeScript` `图像处理`　 [查看源码 ↗](https://github.com/lss1314dks/beadify-demo)
+
+## 常用工具
+
+**Web**　`Vue 3` `TypeScript` `JavaScript`<br>
+**服务端**　`Java` `Spring Boot`<br>
+**桌面**　`Rust` `GPUI`
+
+如果你也在做 Agent，想听听你是怎么处理任务中断和恢复的。遇到轻羽的输入问题，也欢迎[带上出问题的应用和按键顺序来聊聊](https://github.com/lss1314dks/Plume-IME/issues)。
