@@ -42,4 +42,11 @@ Windows 上的离线中文输入法
 **服务端**　`Java` `Spring Boot`<br>
 **桌面**　`Rust` `GPUI`
 
+## 联系我
+
 如果你也在做 Agent，想听听你是怎么处理任务中断和恢复的。遇到轻羽的输入问题，也欢迎[带上出问题的应用和按键顺序来聊聊](https://github.com/lss1314dks/Plume-IME/issues)。
+
+<p>
+  <a href="mailto:3348329805@qq.com"><img src="assets/contact-mail.svg" height="42" alt="QQ 邮箱 · 3348329805@qq.com"></a>
+  <a href="https://x.com/lishishen7i"><img src="assets/contact-x.svg" height="42" alt="X · @lishishen7i"></a>
+</p>
