@@ -16,7 +16,7 @@
 
 ## 写给日常的工具
 
-<img align="left" width="56" src="assets/plume.svg" alt="像素羽毛">
+<img align="left" width="56" src="https://raw.githubusercontent.com/lss1314dks/Plume-IME/main/resources/icons/suyan.svg" alt="轻羽输入法 (Plume IME)">
 
 **[Plume IME · 轻羽输入法](https://github.com/lss1314dks/Plume-IME)**<br>
 Windows 上的离线中文输入法
