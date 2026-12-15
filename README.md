@@ -46,4 +46,4 @@ Windows 上的离线中文输入法
 
 如果你也对 AI Agent、工程实践或者有趣的开源项目感兴趣，欢迎交流。
 
-<a href="mailto:3348329805@qq.com"><img src="assets/contact-mail.svg" width="17" height="17" align="absmiddle" alt="邮箱">&nbsp;3348329805@qq.com</a> &nbsp;·&nbsp; <a href="https://x.com/lishishen7i"><img src="assets/contact-x.svg" width="16" height="16" align="absmiddle" alt="X">&nbsp;@lishishen7i</a>
+📧&nbsp;**[3348329805@qq.com](mailto:3348329805@qq.com)**　·　**𝕏**&nbsp;**[@lishishen7i](https://x.com/lishishen7i)**
